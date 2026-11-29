@@ -1,37 +1,35 @@
-# Hi, I am Harsh Kumar!
+# Hi, I'm Harsh Kumar!
 
 ## About Me
 
-- B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2024–28)
-
-- Currently learning: Linux shell scripting, Git/GitHub workflows, and Python
-
-- Interested in: [Cybersecurity / AI-ML / Full-Stack Development / Data Science]
+- B.Tech CSE (AI & ML) student at K.R. Mangalam University, Gurugram (Batch 2026–2030).
+- Currently learning Python, Linux, Shell Scripting, and Git/GitHub workflows.
+- Interested in Data Science, Artificial Intelligence, and Machine Learning.
+- Focused on building practical projects and strengthening my computer science fundamentals.
 
 ## Technical Skills
 
 | Category | Technologies |
-
-|------------|-----------------------------------------------------|
-
+|---|---|
 | Languages | Python (Beginner), Bash / Shell Scripting |
-
 | Tools | Git, GitHub, VS Code, Linux Terminal, Postman |
-
-| Concepts | File Systems, Process Management, REST APIs, Markdown |
+| Concepts | File Systems, Process Management, REST APIs, JSON, Markdown |
 
 ## Featured Projects
 
-- [CSE103 Lab — LAB 3](https://github.com/[username]/cse103-lab-LAB3)
+### [DeveloperPortfolio](https://github.com/GhostICY22/DeveloperPortfolio)
+My developer portfolio showcasing technical skills, Linux and shell scripting work, API integration, and career roadmap.
 
-Git workflows, API interaction, and Markdown documentation
+### [CSE103 Lab – LAB 3](https://github.com/GhostICY22/cse103-lab-LAB3)
+Practice with Git workflows, API interaction, and Markdown documentation.
 
 ## Currently Working On
 
-- Semester 1 lab projects and building daily problem-solving habits
+- Semester 1 programming and computer science fundamentals.
+- Improving problem-solving skills.
+- Building projects and documenting my learning journey.
 
 ## Connect With Me
 
-- LinkedIn : www.linkedin.com/in/harsh-kumar-5b4090306
-
-- Email : 2601730299@krmu.edu.in
+- **GitHub:** [GhostICY22](https://github.com/GhostICY22)
+- **LinkedIn:** [Harsh Kumar](https://www.linkedin.com/in/harsh-kumar-5b4090306)
